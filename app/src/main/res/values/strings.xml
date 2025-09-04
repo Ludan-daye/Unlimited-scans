@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网络扫描器</string>
+    <string name="network_scan">网络扫描</string>
+    <string name="bluetooth_scan">蓝牙扫描</string>
+    <string name="start_scan">开始扫描</string>
+    <string name="stop_scan">停止扫描</string>
+    <string name="clear_log">清空日志</string>
+    <string name="no_data">暂无数据</string>
+    <string name="permission_required">需要权限</string>
+    <string name="permission_denied">权限被拒绝，无法进行扫描</string>
+    <string name="enter_ip_hint">输入目标IP地址</string>
+    <string name="scan_ports">扫描端口</string>
+    <string name="invalid_ip">IP地址格式不正确</string>
+    <string name="port_scan_started">开始扫描端口...</string>
+    <string name="port_scanner">端口扫描</string>
+    <string name="port_scanner_title">端口扫描器</string>
+    <string name="clear_results">清空结果</string>
+    <string name="no_scan_results">暂无扫描结果</string>
+    <string name="enter_ip_and_start_scan">输入IP地址并点击开始扫描</string>
+    <string name="common_targets">常用目标:</string>
+    <string name="stress_test">压力测试</string>
+    <string name="connection_stress_test">连接压力测试</string>
+    <string name="target_host">目标主机</string>
+    <string name="port">端口</string>
+    <string name="concurrent_connections">并发连接数</string>
+    <string name="total_connections">总连接数</string>
+    <string name="start_test">开始测试</string>
+    <string name="stop_test">停止测试</string>
+    <string name="test_statistics">测试统计</string>
+    <string name="response_time">响应时间</string>
+    <string name="test_log">测试日志</string>
+</resources>
